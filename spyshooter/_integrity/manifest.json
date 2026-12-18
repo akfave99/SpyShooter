@@ -1,6 +1,6 @@
 {
   "files": {
-    "spyshooter/__init__.py": "3b54733a1a85329596de71c9c0d1d31b08a46d78dcc5ab0f7e244e3c4046dbc3",
+    "spyshooter/__init__.py": "32365703962d6d8f045ee7c06d4b2381f3cf668d416734adee9330840ff49fd0",
     "spyshooter/_env.py": "52d6eb28e02972a2db50dc62a07b6c009ad8951cf3bfab323eb59c56136970c8",
     "spyshooter/_integrity/__init__.py": "2069f7423afd87c122a1d994f5ef943b6d90148b0d62ab577d5e3e8f4688e4e1",
     "spyshooter/_integrity/cli.py": "5a16ff1074839c456fe8d931af89af2629c1a1095b56ad3220a379654b27185b",
@@ -45,6 +45,6 @@
     "spyshooter/watch/launchd.py": "0cd61aba78ecdc07f5cad4e2627b59caa3149e054ca401065e5e846bd6553a44",
     "spyshooter/watch/runner.py": "5d56305fc7986ebc7e79602e69ca823c7efb21fbe8085fa3b70ce8a8e87b1726"
   },
-  "generated_at_utc": "2026-12-18T15:46:56+00:00",
+  "generated_at_utc": "2026-12-18T16:34:23+00:00",
   "version": 1
 }

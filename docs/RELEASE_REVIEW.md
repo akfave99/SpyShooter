@@ -5,6 +5,12 @@ The signed app targets Apple Silicon and macOS 26 or later. The Qt libraries
 require macOS 14.4, but the bundled Homebrew Python and other binaries have a
 macOS 26.0 minimum; the cask uses the higher limit.
 
+**Security update:** GitHub Dependabot identified vulnerable AnyIO and certifi
+versions in this 0.1.4 candidate. The 0.1.5 source updates those dependencies;
+rebuild and re-audit the app before distributing it. The 0.1.4 app's normal
+model client is restricted to a loopback endpoint, which limits the relevant
+network exposure, but does not make outdated dependencies suitable for release.
+
 ## Verification performed
 
 - The source test suite passed 219 tests, with two opt-in tests skipped. The

@@ -39,6 +39,13 @@ def main(app: Path) -> None:
             shutil.copy2(spec.origin, destination / Path(spec.origin).name)
         metadata = Path(importlib.metadata.distribution(distribution_name)._path)
         shutil.copytree(metadata, destination / metadata.name, dirs_exist_ok=True)
+    # py2app may copy an outdated host CA bundle. Use the same locked certifi
+    # bundle for the GUI's default SSL configuration and the bundled CLI.
+    certifi_bundle = destination / 'certifi' / 'cacert.pem'
+    openssl_directory = app / 'Contents' / 'Resources' / 'openssl.ca'
+    if not certifi_bundle.is_file() or not openssl_directory.is_dir():
+        raise RuntimeError('Bundled CA certificate paths are unavailable')
+    shutil.copy2(certifi_bundle, openssl_directory / 'cert.pem')
     print(f'Embedded {len(PACKAGES)} CLI runtime dependencies in {destination}', flush=True)
 
 

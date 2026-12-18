@@ -1,11 +1,13 @@
 [project]
 name = "spyshooter"
-version = "0.1.4"
+version = "0.1.5"
 description = "Local-only macOS process monitoring agent"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
+    "anyio>=4.14.2",
+    "certifi>=2026.10.19",
     "click>=8.1",
     "httpx>=0.28.1",
     "openpyxl>=3.1.5",

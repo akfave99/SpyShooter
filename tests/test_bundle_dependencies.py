@@ -15,7 +15,11 @@ def test_bundled_cli_dependencies_are_importable_without_site_packages(tmp_path)
     spec.loader.exec_module(module)
     runtime = tmp_path / 'SpyShooter.app/Contents/Resources/lib/python3.12'
     runtime.mkdir(parents=True)
+    ca_dir = runtime.parent.parent / 'openssl.ca'
+    ca_dir.mkdir()
+    (ca_dir / 'cert.pem').write_text('stale host certificate bundle')
     module.main(tmp_path / 'SpyShooter.app')
+    assert (ca_dir / 'cert.pem').read_bytes() == (runtime / 'certifi/cacert.pem').read_bytes()
     code = ('import sys; sys.path.insert(0, sys.argv[1]); '
             'import click, httpx, httpcore, anyio, certifi, idna, h11, openpyxl, et_xmlfile, psutil, typing_extensions; '
             'assert psutil.pid_exists(1); assert certifi.where()')

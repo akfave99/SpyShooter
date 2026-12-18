@@ -1,5 +1,9 @@
 # Third-party notices for SpyShooter 0.1.4
 
+This inventory describes the previously built 0.1.4 candidate. The 0.1.5
+source updates dependencies in response to security advisories; regenerate
+the inventory and notices against a new bundle before distributing it.
+
 SpyShooter's original code uses the [MIT License](LICENSE). The application
 also contains independently licensed software. The exact copyright and
 license texts collected for this build are in [third_party/licenses](third_party/licenses/);
