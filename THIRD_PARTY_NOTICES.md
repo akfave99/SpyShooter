@@ -1,14 +1,13 @@
-# Third-party notices for SpyShooter 0.1.4
+# Third-party notices for SpyShooter 0.1.5
 
-This inventory describes the previously built 0.1.4 candidate. The 0.1.5
-source updates dependencies in response to security advisories; regenerate
-the inventory and notices against a new bundle before distributing it.
+This inventory describes the 0.1.5 test bundle. Verify the final signed bundle
+against it before distributing the app.
 
 SpyShooter's original code uses the [MIT License](LICENSE). The application
 also contains independently licensed software. The exact copyright and
 license texts collected for this build are in [third_party/licenses](third_party/licenses/);
 in the app, select **Licenses and notices**. The accompanying
-[component inventory](third_party/component-inventory-0.1.4.json) records
+[component inventory](third_party/component-inventory-0.1.5.json) records
 package metadata observed in the pruned release candidate. A package's own
 metadata is evidence, not a substitute for the license and copyright text.
 
@@ -61,6 +60,10 @@ copyright and license texts are included under `third_party/licenses/python-meta
 and `third_party/licenses/upstream-source/`. This includes setuptools' vendored
 `autocommand` 2.2.2, whose metadata identifies LGPLv3; its source is included
 in the accompanying setuptools source archive.
+
+The bundled certifi CA certificates are distributed under MPL 2.0. The full
+license is in `third_party/licenses/native/Mozilla-Public-License-2.0.txt`, and
+the matching certifi source archive is included with the app's notices.
 
 The copies of vendor source and metadata are provided to preserve notices;
 their original licenses govern them. Inclusion does not imply that all software

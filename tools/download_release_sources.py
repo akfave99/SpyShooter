@@ -22,8 +22,9 @@ QT_SOURCES = {
     ),
 }
 PYTHON_SOURCES = {
-    "et-xmlfile", "openpyxl", "pyobjc-core", "pyobjc-framework-cocoa",
-    "pyobjc-framework-security", "pyobjc-framework-usernotifications", "setuptools", "sqlcipher3",
+    "anyio", "certifi", "et-xmlfile", "openpyxl", "pyobjc-core",
+    "pyobjc-framework-cocoa", "pyobjc-framework-security",
+    "pyobjc-framework-usernotifications", "setuptools", "sqlcipher3", "typing-extensions",
 }
 
 

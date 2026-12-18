@@ -1,3 +1,4 @@
+3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04  native/Mozilla-Public-License-2.0.txt
 dba079e24a0286052f9f36a5e0b4f6cc95bc83ada657eb26bef8c0b6473f6512  native/mpdecimal-4.0.1-COPYRIGHT.txt
 7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a  native/openssl-3.5.9-LICENSE.txt
 7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a  native/openssl-3.6.0-LICENSE.txt
@@ -8,8 +9,10 @@ dba079e24a0286052f9f36a5e0b4f6cc95bc83ada657eb26bef8c0b6473f6512  native/mpdecim
 0b01625d853911cd0e2e088dcfb743261034a091bb379246cb25a14cc4c74bf1  native/xz-5.8.4-COPYING.0BSD.txt
 616a3ad264ce29b8f1cb97e53037b139d406899ca8d1f799651e17bfa09830b8  native/xz-5.8.4-COPYING.txt
 5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0  python-metadata/archive/anyio-4.13.0.dist-info/licenses/LICENSE
+5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0  python-metadata/archive/anyio-4.16.0.dist-info/licenses/LICENSE
 ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d  python-metadata/archive/autocommand-2.2.2.dist-info/LICENSE
 86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741  python-metadata/archive/backports.tarfile-1.2.0.dist-info/LICENSE
+e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7  python-metadata/archive/certifi-2026.11.20.dist-info/licenses/LICENSE
 e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7  python-metadata/archive/certifi-2026.4.22.dist-info/licenses/LICENSE
 9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d  python-metadata/archive/click-8.4.0.dist-info/licenses/LICENSE.txt
 7f038029ea5463605dd2278d300099a381bce9e90dda83ccab2042346b6c8107  python-metadata/archive/et_xmlfile-2.0.0.dist-info/AUTHORS.txt
@@ -59,10 +62,13 @@ e92980d643a63a59deeabb5e8ddf24d39353b42a07776dfabd1fdbf25271c7fe  python-metadat
 fa23cf250126548e90008fe92de4ee76d485bfbb3592f5be8aa731775892a960  python-metadata/archive/sqlcipher3-0.6.5.dist-info/licenses/LICENSE
 b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe  python-metadata/archive/tomli-2.4.0.dist-info/licenses/LICENSE
 3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf  python-metadata/archive/typing_extensions-4.15.0.dist-info/licenses/LICENSE
+3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf  python-metadata/archive/typing_extensions-4.16.0.dist-info/licenses/LICENSE
 30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654  python-metadata/archive/wheel-0.46.3.dist-info/licenses/LICENSE.txt
 5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d  python-metadata/archive/zipp-3.23.0.dist-info/licenses/LICENSE
 fa23cf250126548e90008fe92de4ee76d485bfbb3592f5be8aa731775892a960  python-metadata/sqlcipher3-0.6.5-LICENSE.txt
 5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0  python-metadata/unpacked/anyio-4.13.0.dist-info/licenses/LICENSE
+5361ac9dc58f2ef5fd2e9b09c68297c17f04950909bbc8023bdb82eacf22c2b0  python-metadata/unpacked/anyio-4.16.0.dist-info/licenses/LICENSE
+e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7  python-metadata/unpacked/certifi-2026.11.20.dist-info/licenses/LICENSE
 e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7  python-metadata/unpacked/certifi-2026.4.22.dist-info/licenses/LICENSE
 9a8ad106a394e853bfe21f42f4e72d592819a22805d991b5f3275029292b658d  python-metadata/unpacked/click-8.4.0.dist-info/licenses/LICENSE.txt
 7f038029ea5463605dd2278d300099a381bce9e90dda83ccab2042346b6c8107  python-metadata/unpacked/et_xmlfile-2.0.0.dist-info/AUTHORS.txt
@@ -89,6 +95,7 @@ b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe  python-metadat
 30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654  python-metadata/unpacked/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt
 5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d  python-metadata/unpacked/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE
 3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf  python-metadata/unpacked/typing_extensions-4.15.0.dist-info/licenses/LICENSE
+3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf  python-metadata/unpacked/typing_extensions-4.16.0.dist-info/licenses/LICENSE
 7f038029ea5463605dd2278d300099a381bce9e90dda83ccab2042346b6c8107  upstream-source/et_xmlfile-2.0.0.tar.gz/AUTHORS.txt
 4ccdaaebc0f44b83720ec0399bb7ab329adce067dd62f73c5535a2dc05628ab2  upstream-source/et_xmlfile-2.0.0.tar.gz/LICENCE.python
 0c84bb42f5d367e5ebf9fc2dde35b16141df5ee0fdc189250858bc6c5560f69e  upstream-source/et_xmlfile-2.0.0.tar.gz/LICENCE.rst

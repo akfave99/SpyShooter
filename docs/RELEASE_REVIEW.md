@@ -1,4 +1,16 @@
-# SpyShooter 0.1.4 release review
+# SpyShooter release review
+
+## 0.1.5 security candidate
+
+The source updates AnyIO and certifi beyond the affected versions identified
+by GitHub. A new ad hoc test bundle passed the source suite (219 passed, two
+skipped), CLI integrity verification, an offscreen synthetic GUI check, and
+certificate-store checks. The two bundled CA files match and the affected
+emSign ECC Root CA - G3 is absent. The candidate's dependency inventory is in
+`third_party/component-inventory-0.1.5.json`. It is not yet a signed public
+release; verify the final bundle and remaining licensing items before release.
+
+## Earlier 0.1.4 candidate
 
 This is a local release candidate, not a public release or legal certification.
 The signed app targets Apple Silicon and macOS 26 or later. The Qt libraries
