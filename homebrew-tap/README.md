@@ -13,8 +13,6 @@ brew tap akfave99/spyshooter
 brew install --cask akfave99/spyshooter/spyshooter
 ```
 
-The current 0.1.4 cask refers to an older candidate with dependency advisories;
-it must be updated and retested against a corrected build before publication.
 On each release, upload the exact signed archive, confirm its public HTTPS URL,
 and update both `version` and `sha256`. Test installation, launch, update, and
 uninstall before calling the release available. The current release candidate

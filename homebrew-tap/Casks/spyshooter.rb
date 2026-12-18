@@ -1,7 +1,6 @@
-# Unpublished 0.1.4 candidate: update after rebuilding with patched dependencies.
 cask "spyshooter" do
-  version "0.1.4"
-  sha256 "6cc0ce9390d990617e46d2e73599d95c475b88181ab889b9444b2ea4255e867a"
+  version "0.1.5"
+  sha256 "f1d0ba1ece05fe5354830648aca4e2ee85afe7919825c72f35d1284e849685be"
 
   url "https://github.com/akfave99/SpyShooter/releases/download/v#{version}/SpyShooter-#{version}.zip"
   name "SpyShooter"

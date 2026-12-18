@@ -3,12 +3,15 @@
 ## 0.1.5 security candidate
 
 The source updates AnyIO and certifi beyond the affected versions identified
-by GitHub. A new ad hoc test bundle passed the source suite (219 passed, two
-skipped), CLI integrity verification, an offscreen synthetic GUI check, and
-certificate-store checks. The two bundled CA files match and the affected
-emSign ECC Root CA - G3 is absent. The candidate's dependency inventory is in
-`third_party/component-inventory-0.1.5.json`. It is not yet a signed public
-release; verify the final bundle and remaining licensing items before release.
+by GitHub. The source suite passed (219 passed, two skipped). A Developer ID
+signed candidate passed signature and CLI integrity verification, an offscreen
+synthetic GUI check, and certificate-store checks. The two bundled CA files
+match and the affected emSign ECC Root CA - G3 is absent. The signed bundle's
+Python package versions match `third_party/component-inventory-0.1.5.json`,
+and its included license-file checksums were verified. A temporary local-file
+Homebrew cask installed the signed 0.1.5 candidate to an isolated folder; its
+CLI integrity check and uninstall succeeded. The remaining licensing items and
+public Homebrew download have not yet been verified.
 
 ## Earlier 0.1.4 candidate
 
