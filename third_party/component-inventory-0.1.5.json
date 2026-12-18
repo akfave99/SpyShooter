@@ -1,5 +1,5 @@
 {
-  "description": "Metadata inventory from the ad hoc SpyShooter 0.1.5 test bundle; verify the final signed bundle before distribution.",
+  "description": "Metadata inventory from a SpyShooter 0.1.5 release-candidate bundle; verify the final signed bundle before distribution.",
   "native_components": [
     "CPython 3.12.15",
     "SQLCipher 4.20.0 community, statically linked in sqlcipher3",

@@ -3,8 +3,14 @@ set -euo pipefail
 PROJECT_DIR=$(cd "$(dirname "$0")/.." && pwd)
 BUILD_DIR=$(mktemp -d "${TMPDIR:-/tmp}/spyshooter-release.XXXXXX")
 trap 'rm -rf "$BUILD_DIR"' EXIT
-IDENTITY="${SPYSHOOTER_SIGN_IDENTITY:-Developer ID Application: akfave99 (akfave99)}"
+IDENTITY="${SPYSHOOTER_SIGN_IDENTITY:--}"
+TEAM_ID="${SPYSHOOTER_SIGN_TEAM_ID:-}"
+if [ "$IDENTITY" != '-' ] && [ -z "$TEAM_ID" ]; then
+  echo 'SPYSHOOTER_SIGN_TEAM_ID is required for Developer ID release builds.' >&2
+  exit 1
+fi
 export SPYSHOOTER_SIGN_IDENTITY="$IDENTITY"
+export SPYSHOOTER_SIGN_TEAM_ID="$TEAM_ID"
 uv run --no-project --python 3.12 python "$PROJECT_DIR/tools/download_release_sources.py"
 rsync -a --exclude='.git' --exclude='.venv' --exclude='release' --exclude='build' --exclude='dist' --exclude='__pycache__' --exclude='.pytest_cache' --exclude='.augment' --exclude='*.private.sh' --exclude='/assets/*.png' --exclude='/assets/*.icns' "$PROJECT_DIR/" "$BUILD_DIR/"
 (cd "$BUILD_DIR" && uv sync --locked --group desktop --group dev --no-editable --python 3.12)

@@ -1,9 +1,9 @@
 # Bundle audit evidence
 
 The [observed-bundle](observed-bundle/) directory contains a
-**non-final audit snapshot** taken from the release-candidate app on
-December 18, 2026 (UTC). It contains no app executable, capture data, or
-artwork. It is evidence for follow-up, not an approval to distribute that app.
+**non-final audit snapshot** from a release-candidate bundle. It contains no app
+executable, capture data, or artwork. It is evidence for follow-up, not an
+approval to distribute that bundle.
 
 The files were copied byte-for-byte as follows:
 

@@ -295,9 +295,15 @@ class Window(QMainWindow):
             self.output.append("Files do not match their manifest. The update cannot be trusted."); return
         bundle = RESOURCE.parent.parent
         try:
+            from Foundation import NSBundle
+            expected_team = NSBundle.mainBundle().objectForInfoDictionaryKey_(
+                "SpyShooterSigningTeamIdentifier"
+            )
+            if not expected_team:
+                self.output.append("The app does not declare a signing team. Trust was not changed."); return
             verified = subprocess.run(["/usr/bin/codesign", "--verify", "--deep", "--strict", str(bundle)], capture_output=True, text=True, timeout=30)
             details = subprocess.run(["/usr/bin/codesign", "-dv", "--verbose=4", str(bundle)], capture_output=True, text=True, timeout=30)
-            if verified.returncode or details.returncode or "TeamIdentifier=akfave99" not in details.stderr.splitlines():
+            if verified.returncode or details.returncode or f"TeamIdentifier={expected_team}" not in details.stderr.splitlines():
                 self.output.append("The app signature or team identity could not be verified. Trust was not changed."); return
         except (OSError, subprocess.TimeoutExpired) as exc:
             self.output.append(f"Could not verify app signature: {exc}"); return

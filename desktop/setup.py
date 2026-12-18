@@ -1,3 +1,5 @@
+import os
+
 from setuptools import setup
 
 setup(
@@ -13,6 +15,7 @@ setup(
         "packages": ["spyshooter", "sqlcipher3", "click", "httpx", "httpcore", "anyio", "certifi", "idna", "h11", "openpyxl", "et_xmlfile", "psutil"],
         "plist": {"CFBundleIdentifier": "com.akfave99.spyshooter.desktop",
                   "CFBundleName": "SpyShooter", "CFBundleShortVersionString": "0.1.5", "CFBundleVersion": "0.1.5",
+                  "SpyShooterSigningTeamIdentifier": os.environ.get("SPYSHOOTER_SIGN_TEAM_ID", ""),
                   "LSMinimumSystemVersion": "26.0",
                   "LSUIElement": True},
     }},

@@ -38,13 +38,13 @@
     "spyshooter/sample/__init__.py": "23763ad152ee9d7f5073e7a161761230d01fb7ddd99440414e85550da9c4e73d",
     "spyshooter/sample/_storage.py": "6b329d8b4901a06dae56d3be11495ec7f247dee165ccd7b950be7df7b9c22e52",
     "spyshooter/sample/psutil_sampler.py": "7b9e07025a960c034c1b2e8fac86c2ad9c53e79732a727cd1d2853f35c3774d2",
-    "spyshooter/secure_db.py": "be03f762501462981b9196e4600e86bc381fe2f4310359156e5b2a2be08ef7d6",
+    "spyshooter/secure_db.py": "b725929fe01c6bff9941b77d01d6bea4c516c8e94e3e3e8062d434994df76a6f",
     "spyshooter/storage.py": "b78f0e0a775fa3f3f20600d3c44e587c92238d2f92a8de43fc5ec45f40553b00",
     "spyshooter/watch/__init__.py": "373d2f441aaf66e43588507115defa835e1f971eb77c4188f9dee2ec3a3f2b85",
     "spyshooter/watch/cli.py": "63911d2532142846b37472e02447d2145a55e2d14455a1acaa8da8852ca75ee5",
-    "spyshooter/watch/launchd.py": "0cd61aba78ecdc07f5cad4e2627b59caa3149e054ca401065e5e846bd6553a44",
+    "spyshooter/watch/launchd.py": "432fb0405db7f0d8a1a686c32514120c5eb81cc76783c189189576d352b5d497",
     "spyshooter/watch/runner.py": "5d56305fc7986ebc7e79602e69ca823c7efb21fbe8085fa3b70ce8a8e87b1726"
   },
-  "generated_at_utc": "2026-12-18T16:34:23+00:00",
+  "generated_at_utc": "2026-12-18T22:13:25+00:00",
   "version": 1
 }

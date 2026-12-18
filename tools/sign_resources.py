@@ -1,11 +1,11 @@
 """Sign embedded Mach-O files under py2app Resources before sealing the app."""
-from pathlib import Path
 import os
 import subprocess
 import sys
+from pathlib import Path
 
 root = Path(sys.argv[1]) / "Contents" / "Resources"
-identity = os.environ.get("SPYSHOOTER_SIGN_IDENTITY", "Developer ID Application: akfave99 (akfave99)")
+identity = os.environ.get("SPYSHOOTER_SIGN_IDENTITY", "-")
 magics = {b"\xcf\xfa\xed\xfe", b"\xfe\xed\xfa\xcf", b"\xca\xfe\xba\xbe", b"\xbe\xba\xfe\xca", b"\xca\xfe\xba\xbf", b"\xbf\xba\xfe\xca"}
 files = []
 for path in root.rglob("*"):

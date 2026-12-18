@@ -32,16 +32,12 @@ network exposure, but does not make outdated dependencies suitable for release.
 - The source test suite passed 219 tests, with two opt-in tests skipped. The
   separate smoke test was run with synthetic input and an isolated data
   directory; it reads the local process table.
-- The 0.1.4 candidate was signed and verified with the owner's Developer ID.
+- The 0.1.4 candidate was signed and verified with the configured Developer ID.
   An isolated GUI check exercised the new icon, software/privacy notice, absence
   of the removed vendor control, and a synthetic three-source report.
 - A temporary Homebrew cask installed the 0.1.4 archive to a separate folder,
   and its CLI integrity verification succeeded after approving that unnotarized
   test copy. Homebrew uninstalled the test app and command successfully.
-- The owner subsequently installed 0.1.4 over the previous local copy through a
-  local-file Homebrew cask. The installed bundle passed signature verification;
-  its signed-update trust review, privacy control, and live capture startup
-  were checked interactively. This does not test a public download.
 - The updated `tools/build_release.sh` completed in an isolated source copy
   using an ad hoc signature for local testing. Its extracted app passed
   signature verification, CLI integrity verification with Keychain disabled,

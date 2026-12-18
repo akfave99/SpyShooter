@@ -6,28 +6,19 @@ legal opinion or certification of the project.
 
 ## Rights and repository contents
 
-- [x] akfave99 selected MIT for SpyShooter's original code; the project
+- [x] The maintainer selected MIT for SpyShooter's original code; the project
   includes [LICENSE](../LICENSE) and corresponding package metadata.
-- [x] Replace the unlicensed portrait in the source app with new generated
+- [x] Replace artwork without documented redistribution rights with generated
   artwork and retain a record of its origin in [ARTWORK_RIGHTS.md](ARTWORK_RIGHTS.md).
-  The release-candidate app and archived builds still contain the
-  portrait. They are not cleared for distribution.
 - [ ] Confirm that all contributed code, documentation, tests, and included
   assets can be distributed under their stated terms. Audit any copied or
   generated material and preserve required notices. The MIT license for
   SpyShooter does not grant rights in other parties' software or trademarks.
 - [ ] Review source, tests, examples, and history for personal paths, real
-  process or network data, secrets, and the portrait. The known personal paths
-  in the smoke script and RTF tests have been removed; do not publish a real
-  RTF fixture or the ignored local copy of the older smoke script. Some local
-  artifacts are ignored by `.gitignore`, but ignore rules do not remove tracked
-  files, prior commits, or files added by force.
-- [ ] Create a separate, reviewed repository rooted at the project directory
-  or in a sanitized staging copy. This working copy is inside a parent Git
-  repository that also contains unrelated projects: do not stage the parent
-  directory wholesale. Inspect the exact staged files and all history before
-  any push. Avoid committing existing local release archives and the local
-  cask; they include an unapproved artwork or machine-specific paths.
+  process or network data, secrets, and unapproved assets. Ignore rules do not
+  remove tracked files, prior commits, or files added by force.
+- [ ] Inspect the exact staged files and all history before any push. Keep
+  machine-specific build artifacts and release archives outside version control.
 - [ ] Review the project name for conflicting marks in relevant markets. The
   [USPTO trademark search](https://www.uspto.gov/trademarks/search) is a
   starting point, not proof that the name is available worldwide.
@@ -79,8 +70,8 @@ legal opinion or certification of the project.
   Notarization was previously deferred; decide how to handle it before broad
   distribution. A signed but unnotarized app can still encounter Gatekeeper.
   See [Apple's distribution guidance](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
-- [x] Prepare a portable cask pointing to the owner's chosen GitHub release
-  URL. A separate local-file test cask installed and ran the signed candidate;
+- [x] Prepare a portable cask pointing to the project's GitHub release URL. A
+  local-file test cask installed and ran the signed candidate;
   the test app and command were removed afterward.
 - [ ] Publish an approved archive and tap, then test the public HTTPS download,
   its checksum, first launch, command-line use, upgrade, and uninstall on a
