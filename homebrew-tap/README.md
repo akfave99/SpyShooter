@@ -1,12 +1,12 @@
 # SpyShooter Homebrew tap
 
-This directory is prepared as the contents of the future
-`akfave99/homebrew-spyshooter` repository. The cask points to the matching
-versioned archive in `akfave99/SpyShooter` and verifies its SHA-256.
+This directory is prepared for the `akfave99/homebrew-spyshooter` repository.
+The cask points to the matching versioned archive in `akfave99/SpyShooter` and
+verifies its SHA-256.
 
-**The tap and release do not exist yet.** Once the owner publishes both the
-release archive and this tap, users can install on Apple Silicon with macOS 26
-or later:
+**The public tap and release are not available yet.** Once the owner publishes
+both the release archive and this tap, users can install on Apple Silicon with
+macOS 26 or later:
 
 ```sh
 brew tap akfave99/spyshooter
