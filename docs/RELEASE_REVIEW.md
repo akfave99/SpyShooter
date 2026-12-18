@@ -3,7 +3,8 @@
 ## 0.1.5 security candidate
 
 The source updates AnyIO and certifi beyond the affected versions identified
-by GitHub. The source suite passed (219 passed, two skipped). A Developer ID
+by GitHub. The source suite passed (221 passed, two skipped), including
+coverage for reopening the existing window. A Developer ID
 signed candidate passed signature and CLI integrity verification, an offscreen
 synthetic GUI check, and certificate-store checks. The two bundled CA files
 match and the affected emSign ECC Root CA - G3 is absent. The signed bundle's

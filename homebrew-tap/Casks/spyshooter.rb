@@ -1,6 +1,6 @@
 cask "spyshooter" do
   version "0.1.5"
-  sha256 "f1d0ba1ece05fe5354830648aca4e2ee85afe7919825c72f35d1284e849685be"
+  sha256 "b88720d80e399981acc1afd917440f86df51b2cc9061d0fdb5a6a5a663b98461"
 
   url "https://github.com/akfave99/SpyShooter/releases/download/v#{version}/SpyShooter-#{version}.zip"
   name "SpyShooter"
