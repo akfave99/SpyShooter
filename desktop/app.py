@@ -16,6 +16,7 @@ from PySide6.QtWidgets import (
     QPushButton, QTableWidget, QTableWidgetItem, QTextEdit, QVBoxLayout, QWidget, QMessageBox,
 )
 import rumps
+import rumps.rumps as rumps_runtime
 
 from data import read_findings, read_json_lines
 from notifications import AlertTail, Notifications
@@ -834,6 +835,27 @@ class Window(QMainWindow):
             self.output.append(f"Cannot read correlations: {exc}")
 
 
+def show_main_window(window):
+    """Restore the existing window without starting a second app instance."""
+    if window.isMinimized():
+        window.showNormal()
+    else:
+        window.show()
+    window.raise_()
+    window.activateWindow()
+
+
+class SpyShooterApplicationDelegate(rumps_runtime.NSApp):
+    """Preserve rumps' menu-bar delegate and handle Finder reopen events."""
+
+    def applicationShouldHandleReopen_hasVisibleWindows_(self, application, visible):
+        window = self._app.get("window")
+        if window is not None:
+            show_main_window(window)
+        # The window has already been restored; skip AppKit's default handling.
+        return False
+
+
 class Tray(rumps.App):
     def __init__(self, qt_app, window):
         icon = RESOURCE / "assets" / "public" / "spyshooter-icon-128.png"
@@ -855,7 +877,7 @@ class Tray(rumps.App):
         rumps.quit_application()
 
     def show_window(self, _):
-        self.window.show(); self.window.raise_(); self.window.activateWindow()
+        show_main_window(self.window)
 
     def refresh(self, _):
         self.window.refresh()
@@ -889,7 +911,13 @@ class Tray(rumps.App):
 def main():
     qt = QApplication(sys.argv); qt.setQuitOnLastWindowClosed(False)
     window = Window(); window.show()
-    tray = Tray(qt, window); tray.run()
+    tray = Tray(qt, window)
+    original_delegate = rumps_runtime.NSApp
+    rumps_runtime.NSApp = SpyShooterApplicationDelegate
+    try:
+        tray.run()
+    finally:
+        rumps_runtime.NSApp = original_delegate
 
 
 if __name__ == "__main__":

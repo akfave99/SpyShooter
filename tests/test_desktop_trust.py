@@ -14,6 +14,58 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "desktop"))
 app = importlib.import_module("app")
 
 
+def test_finder_reopen_restores_the_existing_window(tmp_path, monkeypatch):
+    import spyshooter._integrity
+    monkeypatch.setattr(app, "ROOT", tmp_path)
+    monkeypatch.setattr(spyshooter._integrity, "verify_integrity",
+                        lambda **kwargs: SimpleNamespace(ok=False, describe=lambda: "not trusted"))
+    qt = QApplication.instance() or QApplication([])
+    window = app.Window()
+    window.show()
+    window.hide()
+    qt.processEvents()
+    assert not window.isVisible()
+
+    delegate = app.SpyShooterApplicationDelegate.alloc().init()
+    delegate._app = {"window": window}
+    assert delegate.respondsToSelector_(b"applicationShouldHandleReopen:hasVisibleWindows:")
+    assert delegate.applicationShouldHandleReopen_hasVisibleWindows_(None, False) is False
+    qt.processEvents()
+    assert window.isVisible()
+    window.shutdown()
+    window.close()
+
+
+def test_main_installs_reopen_delegate_for_the_rumps_event_loop(monkeypatch):
+    observed = []
+    original = app.rumps_runtime.NSApp
+
+    class FakeQt:
+        def __init__(self, args):
+            pass
+
+        def setQuitOnLastWindowClosed(self, value):
+            pass
+
+    class FakeWindow:
+        def show(self):
+            pass
+
+    class FakeTray:
+        def __init__(self, qt, window):
+            pass
+
+        def run(self):
+            observed.append(app.rumps_runtime.NSApp)
+
+    monkeypatch.setattr(app, "QApplication", FakeQt)
+    monkeypatch.setattr(app, "Window", FakeWindow)
+    monkeypatch.setattr(app, "Tray", FakeTray)
+    app.main()
+    assert observed == [app.SpyShooterApplicationDelegate]
+    assert app.rumps_runtime.NSApp is original
+
+
 def test_failed_integrity_disables_protected_actions(tmp_path, monkeypatch):
     import spyshooter._integrity
     monkeypatch.setattr(app, "ROOT", tmp_path)

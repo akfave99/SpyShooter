@@ -2,6 +2,11 @@
 
 The release candidate is Developer ID signed but not notarized. Gatekeeper can report it as unnotarized. A local Homebrew test installation has been exercised; the public GitHub download cannot be tested until the release is published. Notification delivery and privileged Little Snitch collection still need an interactive check on the target Mac. This build targets Apple Silicon and macOS 26 or later.
 
+Closing the window leaves SpyShooter running in the menu bar. Reopen the app
+from Finder or choose **Open SpyShooter** from its menu to restore the window.
+Choose **Quit SpyShooter** from that menu to stop the app and its live capture;
+the unsaved live summary is cleared when the app quits.
+
 ## Explain what's happening
 
 Choose **Live Wireshark traffic** or **Saved Wireshark capture** at the top of the window and click **Explain what's happening**. Live mode reviews the previous hour using the current session's retained packet metadata. Saved mode uses the last analyzed capture, or asks you to select one, and reviews the capture's observed time range plus five minutes at each end. The saved-file reader examines at most the first 100,000 frames and reports its SHA-256 fingerprint. A file that changes during or after analysis is marked provisional.
