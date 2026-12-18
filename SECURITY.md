@@ -7,15 +7,14 @@ incomplete or mistaken; they are not proof of malicious activity.
 ## Reporting a vulnerability
 
 Please do not post exploitable vulnerabilities, credentials, private captures,
-or sensitive logs in a public issue or pull request. If this repository has
-GitHub private vulnerability reporting enabled, open its **Security** tab and
-select **Report a vulnerability**. The maintainer must enable this feature for
-the public repository; see [GitHub's instructions](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).
+or sensitive logs in a public issue or pull request. Private vulnerability
+reporting is enabled for this repository. Open its **Security** tab and select
+**Report a vulnerability** to contact the maintainers privately. See
+[GitHub's reporting instructions](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately).
 
-If that option is unavailable, use a confidential reporting channel published
-by the maintainer. **A backup channel has not yet been established for this
-working copy.** Before public release, the maintainer needs to establish and
-test one or enable GitHub's private reporting as the repository goes public.
+If that option is unavailable, use a confidential channel published by the
+maintainer. A backup channel has not yet been established; you may open an
+issue asking how to contact the maintainer without including sensitive details.
 
 Include affected version, platform, the security impact, and reproducible steps
 using synthetic data. Do not attach private captures or logs unless a safe

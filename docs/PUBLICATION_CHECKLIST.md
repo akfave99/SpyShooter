@@ -41,10 +41,11 @@ legal opinion or certification of the project.
 
 ## Project operations
 
-- [ ] Establish a confidential maintainer contact and enable GitHub private
-  vulnerability reporting when the public repository is created. Test the
-  reporting path and update [SECURITY.md](../SECURITY.md) and the
-  [code of conduct](../CODE_OF_CONDUCT.md) with an actual channel.
+- [x] Enable GitHub private vulnerability reporting for the public repository
+  and verify the setting. A test report has not been submitted.
+- [ ] Establish a backup confidential security contact and a confidential
+  contact for other conduct concerns; update [SECURITY.md](../SECURITY.md) and
+  the [code of conduct](../CODE_OF_CONDUCT.md) when those channels exist.
 - [x] Run the local tests and an isolated smoke test; results are recorded in
   [RELEASE_REVIEW.md](RELEASE_REVIEW.md). The smoke test uses a temporary data
   directory and reads the current process table.
